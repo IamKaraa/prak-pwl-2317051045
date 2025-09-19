@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Dangrek&family=Fira+Code:wght@300..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: rgb(150, 146, 146);
+}
+
+.bungkus{
+    position: absolute;
+    inset: 2px;
+    background: white;
+    border-radius: 8px;
+    z-index: 10;
+}
+
+.foto{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 50px;
+}
+
+.isifoto{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 135px;
+    height: 135px;
+    border: 5px;
+    border-color: white;
+    border-style: outset;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0px 0px 12px 1px rgba(0,0,0,0.78);
+-webkit-box-shadow: 0px 0px 12px 1px rgba(0,0,0,0.78);
+-moz-box-shadow: 0px 0px 12px 1px rgba(0,0,0,0.78);
+}
+
+.isi{
+    font-size: larger;
+    font-family: "Montserrat", sans-serif;
+    border-radius: 50px;
+    font-weight: 500;
+    display: block;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    top: 20px;
+    padding: 15px;
+    margin: 20px;
+    border: none;
+    background-color: rgb(59, 59, 59);
+    color: white;
+    text-decoration: none;
+    
+}
+
+.box {
+    position: relative;
+    width: 350px;
+    height: 500px;
+    border-radius: 8px;
+    background-color: white;
+    box-shadow: 0px 0px 27px -1px rgba(0, 0, 0, 0.7);
+    -webkit-box-shadow: 0px 0px 27px -1px rgba(0, 0, 0, 0.7);
+    -moz-box-shadow: 0px 0px 27px -1px rgba(0, 0, 0, 0.7);
+    overflow: hidden;
+}
+
+.box::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 320px;
+    height: 500px;
+    transform-origin: bottom right;
+    background: linear-gradient(0deg, transparent, black, black);
+    animation: animate 5s linear infinite;
+}
+
+.box::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 320px;
+    height: 500px;
+    transform-origin: bottom right;
+    background: linear-gradient(0deg, transparent, black, black);
+    animation: animate 5s linear infinite;
+    animation-delay: -2.5s;
+}
+
+@keyframes animate {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}

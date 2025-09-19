@@ -1,0 +1,12 @@
+.nama{
+    padding-top: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+.teks{
+    color: azure;
+    font-size: xx-large;
+    font-family: monospace;
+    font-weight: 900;
+}
