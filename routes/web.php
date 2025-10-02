@@ -23,6 +23,6 @@ Route::get('/', function () {
 
 route::get('/profile', [Profilcontroller::class, 'profile']);
 
-route::get('/user', [UserController::class, 'index']);
+route::get('/user', [UserController::class, 'index'])->name('user.index');
 route::get('/user/create', [UserController::class, 'create'])->name('user.create');
 route::post('/user', [UserController::class, 'store'])->name('user.store');
