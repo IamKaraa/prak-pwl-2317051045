@@ -2,6 +2,7 @@
 
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\Profilcontroller;
+use App\Http\Controllers\UserController;
 
 /*
 |--------------------------------------------------------------------------
@@ -21,3 +22,7 @@ Route::get('/', function () {
 // route::get('/profile/{nama}/{npm}/{kelas}', [Profilcontroller::class, 'profile']);
 
 route::get('/profile', [Profilcontroller::class, 'profile']);
+
+route::get('/user', [UserController::class, 'index']);
+route::get('/user/create', [UserController::class, 'create'])->name('user.create');
+route::post('/user', [UserController::class, 'store'])->name('user.store');

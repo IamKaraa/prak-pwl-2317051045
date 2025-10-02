@@ -16,7 +16,7 @@ return new class extends Migration
         $table->id();
         $table->string('nama');
         $table->string( 'npm');
-        $table->string( 'kelas-id')->constrained;
+        $table->string( 'kelas_id')->constrained;
         $table->timestamps();
         });
     }
