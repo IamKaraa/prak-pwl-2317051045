@@ -42,5 +42,7 @@ class UserController extends Controller
             'npm' => $request->input('npm'),
             'kelas_id' => $request->input('kelas_id'),
         ]);
+
+        return redirect()->to('/user');
     }
 }
