@@ -16,4 +16,8 @@ class UserModel extends Model
     {
         return $this->belongsTo(Kelas::class, 'kelas_id');
     }
+
+    public function getUser(){
+        return $this->with('kelas')->get();
+    }
 }
