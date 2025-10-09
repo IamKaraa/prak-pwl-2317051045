@@ -4,6 +4,9 @@
 <div class="container mt-4">
     <h1 class="mb-4 text-center">Daftar Pengguna</h1>
 
+    <a href="{{ route('user.create') }}">Tambah Pengguna</a>
+    <br><br>
+
     <div class="card shadow">
         <div class="card-body">
             <table class="table table-bordered table-striped table-hover align-middle">

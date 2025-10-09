@@ -1,5 +1,24 @@
 @extends('layouts.app')
 @section('content')
+
+<style>
+    /* Pastikan card tidak memotong dropdown */
+    .card {
+        overflow: visible !important;
+    }
+
+    /* Pastikan dropdown punya lapisan lebih tinggi */
+    .form-select {
+        position: relative;
+        z-index: 1050;
+    }
+
+    /* Tambahan opsional: jika dalam container sempit */
+    .container {
+        overflow: visible !important;
+    }
+</style>
+
 <div class="container mt-4">
     <h1 class="mb-4 text-center">Buat Pengguna Baru</h1>
 

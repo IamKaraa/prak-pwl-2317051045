@@ -11,7 +11,7 @@
           <a class="nav-link" href="{{ route('user.index') }}">Daftar Pengguna</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="{{ route('user.create') }}">Tambah Pengguna</a>
+          <a class="nav-link" href="{{ route('matakuliah.index') }}">Daftar Mata Kuliah</a>
         </li>
       </ul>
     </div>
